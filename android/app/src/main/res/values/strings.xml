@@ -1,3 +1,6 @@
 <resources>
-    <string name="app_name">AwesomeProject</string>
+    <string name="app_name">Quanty Pro</string>
+    <string name="facebook_app_id">1123650352545479</string>
+    <string name="facebook_client_token">fe1b72b36efa798e18530d90b97feec9</string>
+
 </resources>

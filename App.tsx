@@ -1,27 +1,28 @@
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
-import React, { useEffect, useState } from 'react';
+import React, { useEffect } from 'react';
+import { SafeAreaView, StatusBar, StyleSheet } from 'react-native';
 import RNBootSplash from 'react-native-bootsplash';
-import CustomSplashScreen from './src/components/CustomSplashScreen';
+import { NavigationContainer } from '@react-navigation/native';
+import { AuthProvider } from "./src/context/AuthContext";
+import AppNavigator from './src/Navigation/Appnavigator';
+import { COLORS } from './src/Constant/Colors';
+
 
 function App() {
-  const isDarkMode = useColorScheme() === 'dark';
-  const [isSplashVisible, setIsSplashVisible] = useState(true);
+
 
   useEffect(() => {
-    // Delay hiding the native splash until the custom splash is ready
-    const hideSplash = async () => {
-      await new Promise(resolve => setTimeout(resolve, 2000)); // Match custom splash duration
-      RNBootSplash.hide({ fade: true });
-      console.log("Native splash screen hidden");
-      setIsSplashVisible(false); // Hide custom splash
-    };
-    hideSplash();
+    RNBootSplash.hide({ fade: true });
   }, []);
 
   return (
-    <View style={styles.container}>
-       <CustomSplashScreen />
-    </View>
+    <SafeAreaView style={styles.container}>
+      <StatusBar backgroundColor={COLORS.screenbackgroundcolor} barStyle="dark-content" />
+      <NavigationContainer>
+        <AuthProvider>
+          <AppNavigator />
+        </AuthProvider>
+      </NavigationContainer>
+    </SafeAreaView>
   );
 }
 
@@ -32,3 +33,28 @@ const styles = StyleSheet.create({
 });
 
 export default App;
+
+
+// import { StyleSheet, View } from 'react-native';
+// import MyText from './src/components/Mytext';
+// import React, { useEffect } from 'react';
+// import RNBootSplash from 'react-native-bootsplash';
+
+// import Mytesting from './src/Mytesting';
+
+// const App = () => {
+//   useEffect(() => {
+//     RNBootSplash.hide({ fade: true });
+//   }, []);
+
+//   return (
+//     <View style={{ flex: 1 }}>
+
+//       <Mytesting />
+//     </View>
+//   );
+// }
+
+// const styles = StyleSheet.create({})
+
+// export default App;

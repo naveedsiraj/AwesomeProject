@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "930141267077",
+    "project_id": "quantypro-afeaf",
+    "storage_bucket": "quantypro-afeaf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:930141267077:android:570fb1eca9a3463c7bb5ec",
+        "android_client_info": {
+          "package_name": "com.quantypro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "930141267077-3sap1fi1bshppq6mag7opvlngkqvkdko.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.quantypro",
+            "certificate_hash": "e6644b3a4ce06f850f595f3ffa6f521380809a4e"
+          }
+        },
+        {
+          "client_id": "930141267077-rg5b8oi1g93cqd78cpnr2ikie054si9d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.quantypro",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "930141267077-o74ro76vpjs059hv3klj64c95uei7165.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrXAdJQlMNejJ3zQ1ITKLlx8VEpFRAgsU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "930141267077-o74ro76vpjs059hv3klj64c95uei7165.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "930141267077-ulf2rdsdar0gm4sg2911k3het1puu7mo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.quantypro"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,20 @@
+export const Services = {
+   SIGNIN_ENDPOINT: 'https://backend.thirdpole.asia/api/auth/token',
+   VERIFY_ENDPOINT: 'https://backend.thirdpole.asia/api/User/VerifyEmail',
+   SIGNUP_ENDPOINT: 'https://backend.thirdpole.asia/api/User/AddUser',
+   ALL_LOCATION: "https://backend.thirdpole.asia/api/Location/GetAll",
+   RESET_PASSWORD: "https://backend.thirdpole.asia/api/User/ResetPassword",
+   VERIFY_RESET_PASSWORD: "https://backend.thirdpole.asia/api/User/VerifyResetPassword",
+   CHANGE_PASSWORD: "https://backend.thirdpole.asia/api/User/ChangePassword",
+   ADD_LOCATION: "https://backend.thirdpole.asia/api/Location/AddOne",
+   GET_LOCATION_FIND_BY: "https://backend.thirdpole.asia/api/Location/GetFindBy",
+   SET_DEFAULT_LOCATION: "https://backend.thirdpole.asia/api/Location/SetDefaultLocatiion",
+   UPDATE_LOCATION: 'https://backend.thirdpole.asia/api/Location/Update',
+   RESEND_VERIFICATION_CODE: 'https://backend.thirdpole.asia/api/User/ResendEmailVerificationCode',
+   ADD_INVENTORY: 'https://backend.thirdpole.asia/api/InventoryItem/AddOne',
+   ALL_INVENTORY: 'https://backend.thirdpole.asia/api/InventoryItem/GetAll',
+   INVENTORY_FIND_BY_ID: 'https://backend.thirdpole.asia/api/InventoryItem/GetFindBy',
+   UPDATE_INVENTORY_ITEM: 'https://backend.thirdpole.asia/api/InventoryItem/Update',
+   DELETE_INVENTOY_ITEM: 'https://backend.thirdpole.asia/api/InventoryItem/Delete',
+   ITEM_TYPES: "https://backend.thirdpole.asia/api/ItemType/GetAll"
+}
