@@ -286,8 +286,8 @@ const styles = StyleSheet.create({
         marginBottom: adjust(16),
         alignItems: 'center',
         justifyContent: 'center',
-        height: adjust(320),
-        gap: adjust(20),
+        height: adjust(400),
+
     },
     bottleImage: {
         width: adjust(150),
